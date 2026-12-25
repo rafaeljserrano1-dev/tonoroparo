@@ -1,0 +1,28 @@
+SITIO WEB - AGROPECUARIA SAN RAFAEL DE TONOROPARO
+==================================================
+Esta carpeta es la página completa. El archivo principal es index.html.
+No borres ni cambies de nombre las carpetas img y video.
+
+OPCION 1 (recomendada): GitHub Pages, gratis, enlace fijo
+----------------------------------------------------------
+1. Crea una cuenta gratis en github.com (si no tienes).
+2. Toca "New repository" (Nuevo repositorio). Nombre: san-rafael. Marca "Public". Crear.
+3. Toca "uploading an existing file". Sube TODO el contenido de esta carpeta
+   (index.html, favicon.png, og-image.jpg, .nojekyll y las carpetas img y video).
+   Consejo: hazlo desde una computadora; en el celular es mas dificil subir carpetas.
+4. Ve a Settings > Pages. En "Branch" elige main y la carpeta / (root). Guardar.
+5. En 1 o 2 minutos tu pagina estara en:
+   https://TU-USUARIO.github.io/san-rafael/
+
+OPCION 2 (mas facil): Netlify Drop, gratis
+------------------------------------------
+1. Entra a app.netlify.com/drop (con cuenta gratis).
+2. Arrastra esta carpeta completa a la pagina.
+3. Te da un enlace al instante. En "Site configuration" puedes cambiar el nombre,
+   por ejemplo: sanrafael-tonoroparo.netlify.app
+
+DESPUES DE PUBLICAR
+-------------------
+Pasame el enlace final y ajusto la vista previa de WhatsApp (la imagen og-image.jpg
+necesita la direccion completa de la pagina) y lo dejo todo verificado.
+Para cambiar algo de la pagina, pideme el cambio y te preparo una carpeta nueva.
