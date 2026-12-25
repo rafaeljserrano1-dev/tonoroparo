@@ -93,10 +93,15 @@ footer{padding:34px 0 50px;text-align:center;color:var(--mut);font-family:system
 .vbody span{display:inline-block;background:var(--green);color:var(--bg);padding:7px 16px;border-radius:999px;font-size:14px;font-weight:600}
 .vthumb{position:relative;overflow:hidden}.vthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.vthumb::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.28);z-index:1}.vplay{position:relative;z-index:2}
 .faq{background:var(--green2);border-radius:22px;padding:24px;font-family:system-ui,sans-serif}.faq p{margin:0 0 14px}.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{display:inline-block;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:10px 16px;text-decoration:none;font-size:15px}.chip:hover,.chip:focus-visible{border-color:var(--green)}
+#recientes .gal img{height:230px}#recientes .gal figure:nth-child(8){grid-column:1/-1}#recientes .gal figure:nth-child(8) img{height:auto;max-height:420px}
+.manual{display:grid;grid-template-columns:minmax(0,190px) 1fr;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+.manual>img{width:100%;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.25)}.manual h3{font-size:22px}.manual p{margin:0 0 10px}
+.manual .btn{margin:6px 8px 0 0}.manual .btn.alt{margin-left:0}
+@media(max-width:700px){.manual{grid-template-columns:1fr;text-align:center}.manual>img{max-width:200px;margin:auto}}
 </style>
 </head>
 <body>
-<nav><b style="display:flex;align-items:center;gap:8px"><img src="img/foto-01.webp" alt="Logo San Rafael de Tonoroparo" width="44" height="44" class="logo"> San Rafael de Tonoroparo</b><span><a href="#historia">Historia</a><a href="#reencuentros">Reencuentros</a><a href="#semanasanta">Semana Santa</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a></span></nav>
+<nav><b style="display:flex;align-items:center;gap:8px"><img src="img/foto-01.webp" alt="Logo San Rafael de Tonoroparo" width="44" height="44" class="logo"> San Rafael de Tonoroparo</b><span><a href="#historia">Historia</a><a href="#reencuentros">Reencuentros</a><a href="#semanasanta">Semana Santa</a><a href="#recientes">Recientes</a><a href="#videos">Videos</a><a href="#contacto">Contacto</a></span></nav>
 
 <div class="wrap">
 <header class="hero">
@@ -137,7 +142,6 @@ footer{padding:34px 0 50px;text-align:center;color:var(--mut);font-family:system
   <h2>Línea del tiempo</h2>
   <p>Fotos de nuestro archivo familiar, de la más antigua a la más reciente.</p>
   <ol class="tl2">
-<li><div class="yr">1997</div><div class="tb"><h3>Camino a la felicidad</h3><img src="img/foto-04.webp" alt="Camino a la felicidad" data-z loading="lazy"><img src="img/foto-05.webp" alt="San Rafael en el camino" data-z loading="lazy" style="margin-top:10px"></div></li>
 <li><div class="yr">1998</div><div class="tb"><h3>Una jornada en la finca</h3><p>Actividades en el corredor de la finca, con los más pequeños de la familia como protagonistas.</p><img src="img/foto-06.webp" alt="Una jornada en la finca" data-z loading="lazy"></div></li>
 <li><div class="yr">1999</div><div class="tb"><h3>Semana Santa 1999</h3><p>«Bienvenidos a Semana Santa 99, San Rafael de Tonoroparo»: el camino de entrada se vistió de fiesta para recibir a la familia.</p><img src="img/foto-07.webp" alt="Semana Santa 1999" data-z loading="lazy"></div></li>
 <li><div class="yr">2000</div><div class="tb"><h3>22 de abril de 2000</h3><p>Música, tambores y baile: la finca también era lugar de celebración.</p><img src="img/foto-08.webp" alt="22 de abril de 2000" data-z loading="lazy"></div></li>
@@ -202,6 +206,24 @@ footer{padding:34px 0 50px;text-align:center;color:var(--mut);font-family:system
     <figure><img src="img/foto-35.webp" alt="La familia junto al altar de la capilla, con girasoles y flores" data-z loading="lazy"><figcaption>La familia junto al altar de la capilla, con girasoles y flores</figcaption></figure>
     <figure><img src="img/foto-36.webp" alt="En familia, frente a la capilla" data-z loading="lazy"><figcaption>En familia, frente a la capilla</figcaption></figure>
     <figure><img src="img/foto-37.webp" alt="Armando el arreglo de flores junto a la imagen" data-z loading="lazy"><figcaption>Armando el arreglo de flores junto a la imagen</figcaption></figure>
+    <figure><img src="img/ss-01.webp" alt="Reunidos frente a la capilla, de los más pequeños a los mayores" data-z loading="lazy"><figcaption>Reunidos frente a la capilla, de los más pequeños a los mayores</figcaption></figure>
+    <figure><img src="img/ss-02.webp" alt="Arreglo de flores con girasoles junto a la imagen de Jesús" data-z loading="lazy"><figcaption>Arreglo de flores con girasoles junto a la imagen de Jesús</figcaption></figure>
+    <figure><img src="img/ss-03.webp" alt="La imagen con su arreglo de girasoles y margaritas, frente a una capilla" data-z loading="lazy"><figcaption>La imagen con su arreglo de girasoles y margaritas, frente a una capilla</figcaption></figure>
+  </div>
+</section>
+
+<section id="recientes">
+  <h2>Momentos recientes</h2>
+  <p>San Rafael de Tonoroparo hoy: su gente, su tierra y su naturaleza.</p>
+  <div class="gal">
+    <figure><img src="img/reciente-01.webp" alt="El camino de la finca junto al maizal" data-z loading="lazy"><figcaption>El camino de la finca junto al maizal</figcaption></figure>
+    <figure><img src="img/reciente-02.webp" alt="La casa de la finca, entre los árboles" data-z loading="lazy"><figcaption>La casa de la finca, entre los árboles</figcaption></figure>
+    <figure><img src="img/reciente-03.webp" alt="La laguna" data-z loading="lazy"><figcaption>La laguna</figcaption></figure>
+    <figure><img src="img/reciente-04.webp" alt="Camino de la finca, entre el monte y el maizal" data-z loading="lazy"><figcaption>Camino de la finca, entre el monte y el maizal</figcaption></figure>
+    <figure><img src="img/reciente-05.webp" alt="Una iguana entre las hojas" data-z loading="lazy"><figcaption>Una iguana entre las hojas</figcaption></figure>
+    <figure><img src="img/reciente-06.webp" alt="Un momento de descanso bajo los árboles" data-z loading="lazy"><figcaption>Un momento de descanso bajo los árboles</figcaption></figure>
+    <figure><img src="img/reciente-07.webp" alt="Pescando en la laguna" data-z loading="lazy"><figcaption>Pescando en la laguna</figcaption></figure>
+    <figure><img src="img/reciente-08.webp" alt="En familia, al caer la tarde" data-z loading="lazy"><figcaption>En familia, al caer la tarde</figcaption></figure>
   </div>
 </section>
 
@@ -276,6 +298,21 @@ footer{padding:34px 0 50px;text-align:center;color:var(--mut);font-family:system
     <div class="card"><div class="ic">🦴</div><h3>Fósforo</h3><p>Trabaja con el calcio en huesos y dientes fuertes.</p></div>
   </div>
   <p class="note">Los cortes magros, bien cocidos y en porciones adecuadas, encajan en una dieta equilibrada.</p>
+</section>
+
+<section id="mas-sobre-nosotros">
+  <h2>Más sobre nosotros</h2>
+  <p>Si quieres conocer a fondo cómo trabajamos, aquí está nuestro manual técnico.</p>
+  <div class="manual">
+    <img src="img/manual-portada.webp" alt="Portada del Manual Técnico de Producción Porcina, Tomo I" loading="lazy">
+    <div>
+      <h3>Manual Técnico de Producción Porcina · Tomo I</h3>
+      <p>Experiencia, tradición e innovación para una producción porcina sostenible.</p>
+      <p class="note">Primera edición · 2026 · 39 páginas · PDF</p>
+      <a class="btn" href="docs/manual-tecnico-produccion-porcina.pdf" target="_blank" rel="noopener">Ver el manual</a>
+      <a class="btn alt" href="docs/manual-tecnico-produccion-porcina.pdf" download>Descargar</a>
+    </div>
+  </div>
 </section>
 
 <section id="preguntas">
